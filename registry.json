@@ -1,0 +1,233 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "rubber-hose-ui",
+  "homepage": "https://rubber-hose-ui.vercel.app",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:file",
+      "title": "Rubber Hose Button",
+      "description": "A button who is a red dome with a grin. Press him and a gloved fist comes down and flattens him, with stars and BOP!; let go and he springs back black-eyed and bandaged, with birds going round his head. One file of about 208 KB with its drawings inside it, no dependencies, defines <hose-button>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "button",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "button/button.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/button.js"
+        }
+      ],
+      "docs": "Rubber Hose Button is a plain script that registers a custom element. Load /rubber-hose-ui/button.js with a script tag (not a module), then use <hose-button>Confirm</hose-button>. Listen for click; type=\"submit\" submits its form. The text inside is its accessible name and is not shown. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "toggle",
+      "type": "registry:file",
+      "title": "Rubber Hose Toggle",
+      "description": "A switch whose knob is a lightbulb. Off, he is grey and half asleep. Switch it on and he stretches across like taffy, lights up, and throws his fists in the air under a ring of rays, with CLICK!. One file of about 160 KB with its drawings inside it, no dependencies, defines <hose-toggle>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "switch",
+        "toggle",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "toggle/toggle.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/toggle.js"
+        }
+      ],
+      "docs": "Rubber Hose Toggle is a plain script that registers a custom element. Load /rubber-hose-ui/toggle.js with a script tag (not a module), then use <hose-toggle label=\"Lights\"></hose-toggle>. Read el.checked and listen for change. Works in forms with a name. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "slider",
+      "type": "registry:file",
+      "title": "Rubber Hose Slider",
+      "description": "A slider who is a trombone. His slide is the track and his own gloved hand on its handle is the thumb. Notes come out of the bell while it moves, and a fast pull gets a TOOT!. One file of about 140 KB with its drawings inside it, no dependencies, defines <hose-slider>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "slider",
+        "range",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "slider/slider.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/slider.js"
+        }
+      ],
+      "docs": "Rubber Hose Slider is a plain script that registers a custom element. Load /rubber-hose-ui/slider.js with a script tag (not a module), then use <hose-slider value=\"35\" label=\"Volume\"></hose-slider>, with min, max and step. Read el.value; it fires input and change. Works in forms with a name. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:file",
+      "title": "Rubber Hose Checkbox",
+      "description": "A checkbox who is a square fellow with a blank front. Tick him and his own arm swings round and slaps the check mark on, with ink flying and SPLAT!. Untick him and he wipes it off in a puff. One file of about 133 KB with its drawings inside it, no dependencies, defines <hose-checkbox>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "checkbox",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "checkbox/checkbox.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/checkbox.js"
+        }
+      ],
+      "docs": "Rubber Hose Checkbox is a plain script that registers a custom element. Load /rubber-hose-ui/checkbox.js with a script tag (not a module), then use <hose-checkbox>Remember me</hose-checkbox>. Read el.checked and listen for change. Works in forms with a name. The text inside is its accessible name and is not shown. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "radio",
+      "type": "registry:file",
+      "title": "Rubber Hose Radio",
+      "description": "A radio group of round faces, one to a choice. The chosen one is blue, wide awake and bouncing; the others are cream and dozing off. Pick a sleeper and he pops awake with POP! while the last one nods off. One file of about 116 KB with its drawings inside it, no dependencies, defines <hose-radio>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "radio",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "radio/radio.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/radio.js"
+        }
+      ],
+      "docs": "Rubber Hose Radio is a plain script that registers a custom element. Load /rubber-hose-ui/radio.js with a script tag (not a module), then use <hose-radio label=\"Plan\"><option value=\"a\" selected>Option A</option><option value=\"b\">Option B</option></hose-radio>. Read el.value and listen for change. Works in forms with a name. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "input",
+      "type": "registry:file",
+      "title": "Rubber Hose Text input",
+      "description": "A text field with a fountain pen standing on it. His nib sits on the caret: he goes wherever the caret goes, hops when a letter lands and flicks ink off his nib. One file of about 95 KB with its drawings inside it, no dependencies, defines <hose-input>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "input",
+        "text",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "input/input.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/input.js"
+        }
+      ],
+      "docs": "Rubber Hose Text input is a plain script that registers a custom element. Load /rubber-hose-ui/input.js with a script tag (not a module), then use <hose-input label=\"Name\" placeholder=\"Type something…\"></hose-input>. Read and set el.value; it fires input and change. Works in forms with a name. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "tabs",
+      "type": "registry:file",
+      "title": "Rubber Hose Tabs",
+      "description": "Folder tabs on a rail. The active one is alive: he stands up out of the rail with his fists in the air and his legs kicking underneath. Pick another and the first drops back while the new one pops up. One file of about 120 KB with its drawings inside it, no dependencies, defines <hose-tabs>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "tabs",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "tabs/tabs.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/tabs.js"
+        }
+      ],
+      "docs": "Rubber Hose Tabs is a plain script that registers a custom element. Load /rubber-hose-ui/tabs.js with a script tag (not a module), then use <hose-tabs label=\"Sections\"><option>Home</option><option>Profile</option></hose-tabs>, two to four tabs. Listen for change (e.detail: index, value, label) and show the panel yourself. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "progress",
+      "type": "registry:file",
+      "title": "Rubber Hose Progress",
+      "description": "A loading bar who is a thermometer lying on his side, propped up on his hands. The red climbs his tube while he strains and sweats; at a hundred he lets out a PHEW! and throws his fists up. One file of about 146 KB with its drawings inside it, no dependencies, defines <hose-progress>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "progress",
+        "loading",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "progress/progress.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/progress.js"
+        }
+      ],
+      "docs": "Rubber Hose Progress is a plain script that registers a custom element. Load /rubber-hose-ui/progress.js with a script tag (not a module), then use <hose-progress label=\"Loading\"></hose-progress> and call el.set(n) with progress from 0 to 1. Listen for hose:done (fires once). el.reset() for the next task. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "rating",
+      "type": "registry:file",
+      "title": "Rubber Hose Rating",
+      "description": "Five stars in a chorus line. The ones you have given are yellow, laughing and kicking in time; the rest are pale and asleep. They wake one after another when the score goes up, with POP!. One file of about 113 KB with its drawings inside it, no dependencies, defines <hose-rating>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "rating",
+        "stars",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "rating/rating.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/rating.js"
+        }
+      ],
+      "docs": "Rubber Hose Rating is a plain script that registers a custom element. Load /rubber-hose-ui/rating.js with a script tag (not a module), then use <hose-rating label=\"Rating\"></hose-rating>. Read el.value (0 to 5) and listen for change. Works in forms with a name. More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "toast",
+      "type": "registry:file",
+      "title": "Rubber Hose Toast",
+      "description": "A notification who is a toaster. Call show() and he hops up, braces, shakes, and a slice of toast with the message written on it jumps out of his slot, with DING!. One file of about 174 KB with its drawings inside it, no dependencies, defines <hose-toast>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "toast",
+        "notification",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "toast/toast.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/toast.js"
+        }
+      ],
+      "docs": "Rubber Hose Toast is a plain script that registers a custom element. Load /rubber-hose-ui/toast.js with a script tag (not a module), put <hose-toast></hose-toast> where toasts should appear and call el.show(\"Saved!\"). It stays for the duration attribute (3.6 s) or until el.hide(). More: https://rubber-hose-ui.vercel.app"
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:file",
+      "title": "Rubber Hose Tooltip",
+      "description": "A help button with a bird behind it. Point at the question mark, focus it or tap it, and the bird pops up towing the hint on a balloon, with TWEET!. One file of about 130 KB with its drawings inside it, no dependencies, defines <hose-tooltip>.",
+      "author": "Justin Finkelman <https://github.com/finktheartist>",
+      "categories": [
+        "tooltip",
+        "cartoon",
+        "animation"
+      ],
+      "files": [
+        {
+          "path": "tooltip/tooltip.js",
+          "type": "registry:file",
+          "target": "~/public/rubber-hose-ui/tooltip.js"
+        }
+      ],
+      "docs": "Rubber Hose Tooltip is a plain script that registers a custom element. Load /rubber-hose-ui/tooltip.js with a script tag (not a module), then use <hose-tooltip text=\"Helpful hint!\"></hose-tooltip>. Opens on hover, focus and tap; Escape closes it. More: https://rubber-hose-ui.vercel.app"
+    }
+  ]
+}
