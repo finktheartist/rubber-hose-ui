@@ -83,7 +83,7 @@ ${[...c.limits, ...COMMON_LIMITS].map((l) => `- ${l}`).join('\n')}
   .pill:active { translate: 0 2px; box-shadow: 0 1px 0 rgba(37, 29, 22, .25); }
   a { color: inherit; } :focus-visible { outline: 3px dashed var(--ink); outline-offset: 3px; }
   code { font: inherit; padding: 0 5px 1px; border-radius: 6px; background: rgba(251, 231, 192, .8); border: 1.5px solid rgba(37, 29, 22, .3); }
-  .embed, .embed body { background: none; } .embed body { place-items: start center; min-height: 0; } .embed h1, .embed .sub, .embed .hint, .embed .back { display: none; } .embed main { padding: 0; }
+  .embed { background: var(--paper); } .embed body { place-items: start center; min-height: 0; } .embed h1, .embed .sub, .embed .hint, .embed .back { display: none; } .embed main { padding: 0; }
 </style>
 </head>
 <body>
